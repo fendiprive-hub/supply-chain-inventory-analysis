@@ -1,0 +1,21 @@
+﻿product_id,product_name,category,subcategory,supplier_id,unit_cost,reorder_point,safety_stock,lead_time_days
+P1001,Wireless Mouse,Electronics,Accessories,S-01,$18.50,12,8,14
+P1002,USB-C Hub,Electronics,Accessories,S-02,$32.00,10,6,21
+P1003,Laptop Stand,Electronics,Accessories,S-01,$27.50,15,10,10
+P1004,Bluetooth Speaker,Electronics,Audio,S-03,$45.00,8,5,28
+P1005,Mechanical Keyboard,Electronics,Accessories,S-02,$62.00,9,6,21
+P1006,Webcam HD,Electronics,Accessories,S-03,$39.00,12,7,28
+P1007,Power Bank 10000mAh,Electronics,Mobile,S-04,$24.00,20,12,14
+P1008,Phone Charger 30W,Electronics,Mobile,S-04,$16.00,25,15,14
+P1009,Desk Lamp,Home,Lighting,S-05,$22.00,14,8,12
+P1010,Storage Box,Home,Storage,S-05,$9.50,30,18,12
+P1011,Water Bottle 750ml,Home,Kitchen,S-06,$12.00,24,14,9
+P1012,Coffee Grinder,Home,Kitchen,S-06,$54.00,7,4,18
+P1013,Yoga Mat,Sports,Fitness,S-07,$19.00,18,10,10
+P1014,Resistance Bands Set,Sports,Fitness,S-07,$11.50,22,12,10
+P1015,Running Belt,Sports,Outdoor,S-08,$14.00,16,9,16
+P1016,Camping Lantern,Sports,Outdoor,S-08,$29.00,10,6,16
+P1017,Notebook A5,Stationery,Paper,S-09,$3.50,60,35,7
+P1018,Gel Pen Pack,Stationery,Writing,S-09,$4.80,55,30,7
+P1019,Desk Organizer,Stationery,Office,S-10,$13.00,20,12,11
+P1020,Printer Paper 500 sheets,Stationery,Paper,S-10,$6.50,45,25,11

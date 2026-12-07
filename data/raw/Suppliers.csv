@@ -1,0 +1,11 @@
+﻿supplier_id,supplier_name,country,ordering_channel,standard_lead_time_days
+S-01,Northstar Components,Indonesia,Email,5
+S-02,TechSource Trading,Malaysia,Portal,7
+S-03,Sound & Vision Supply,Singapore,Email,6
+S-04,Mobile Essentials Co.,Indonesia,Portal,4
+S-05,HomeWorks Distribution,Indonesia,Email,5
+S-06,KitchenPro Wholesale,Thailand,Portal,8
+S-07,ActiveLife Supplies,Indonesia,Email,4
+S-08,Trail & Camp Wholesale,Vietnam,Portal,9
+S-09,Paperline Partners,Indonesia,Email,3
+S-10,OfficeGoods Asia,Malaysia,Portal,6
